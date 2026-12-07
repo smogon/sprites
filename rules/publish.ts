@@ -171,11 +171,10 @@ export function firstWins(manifest: Manifest, dest: Dest,
                           opts: NameOpts = {}): (f: Sprite) => Promise<void> {
     let seen = new Set<string>();
     return async (f: Sprite): Promise<void> => {
-        let names = publishedNames(f, opts);
-        if (names.some(n => seen.has(n))) {
-            return;
-        }
-        for (let name of names) {
+        for (let name of publishedNames(f, opts)) {
+            if (seen.has(name)) {
+                continue;
+            }
             seen.add(name);
             await manifest.copy(f, dest, name);
         }
