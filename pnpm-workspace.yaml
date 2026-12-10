@@ -1,6 +1,2 @@
 packages:
   - 'tools/*'
-  - 'lib/*'
-  - "data/lib"
-allowBuilds:
-  better-sqlite3: set this to true or false

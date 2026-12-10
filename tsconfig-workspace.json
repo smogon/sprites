@@ -1,12 +1,6 @@
 {
     "files": [],
     "references": [
-        {"path": "./tsconfig.json"},
-        {"path": "tools/build"},
-        {"path": "tools/deploy"},
-        {"path": "tools/smogdexspritesheet"},
         {"path": "tools/trim"},
-        {"path": "lib/root"},
-        {"path": "data/lib"},
     ]
 }

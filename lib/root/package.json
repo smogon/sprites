@@ -1,7 +1,0 @@
-{
-    "name": "@smogon/sprite-root",
-    "type": "module",
-    "dependencies": {
-        "@types/node": "^24.10.7"
-    }
-}

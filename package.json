@@ -1,12 +1,7 @@
 {
     "type": "module",
     "scripts": {
-        "build": "node tools/deploy/index.ts build",
         "check": "tsc --build tsconfig-workspace.json"
-    },
-    "dependencies": {
-        "@smogon/sprite-data": "workspace:*",
-        "@smogon/sprite-root": "workspace:*"
     },
     "devDependencies": {
         "@types/node": "^24.10.7",

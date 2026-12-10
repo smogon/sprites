@@ -1,9 +1,0 @@
-{
-    "extends": "./tsconfig-base",
-    "include": ["*.build.ts", "rules/*.ts"],
-    "references": [
-        {"path": "tools/build"},
-        {"path": "tools/deploy"},
-        {"path": "data/lib"}
-    ]
-}
