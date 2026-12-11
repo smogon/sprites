@@ -28,6 +28,9 @@ Beyond the per-directory flags below:
 - `-c` Which of several identical formes, where pokemon-showdown gives one name
   to more than one of the games' forme slots (Zygarde's Power Construct pair,
   Minior's seven meteors)
+- `-d` Cosmetic, per-forme variations; similar to forme, a lack of this flag
+  means the base value, so for example in Alcremie's case its Vanilla Cream
+  forme and Strawberry cosmetic are never encoded
 
 # sprites/gen1
 
