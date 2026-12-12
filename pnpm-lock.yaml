@@ -15,6 +15,12 @@ importers:
         specifier: ~7.0.2
         version: 7.0.2
 
+  tools/spritecollab:
+    dependencies:
+      '@types/node':
+        specifier: ^24.10.7
+        version: 24.13.3
+
   tools/trim:
     dependencies:
       '@types/node':

@@ -1,6 +1,7 @@
 {
     "files": [],
     "references": [
+        {"path": "tools/spritecollab"},
         {"path": "tools/trim"},
     ]
 }
